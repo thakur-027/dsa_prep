@@ -1,3 +1,4 @@
+
 SELECT name
 FROM SalesPerson
 WHERE sales_id NOT IN (
