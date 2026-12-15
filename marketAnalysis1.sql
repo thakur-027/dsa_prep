@@ -5,6 +5,7 @@ SELECT
 FROM 
     Users u
 LEFT JOIN 
+    
     Orders o 
     ON u.user_id = o.buyer_id 
     AND YEAR(o.order_date) = 2019
