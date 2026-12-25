@@ -1,3 +1,4 @@
+
 SELECT 
     CASE 
         WHEN MOD(id, 2) != 0 AND id != (SELECT MAX(id) FROM Seat) THEN id + 1
