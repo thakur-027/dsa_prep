@@ -9,6 +9,7 @@
  * };
  */
 class Solution {
+
 public:
     ListNode* reverseList(ListNode* head) {
         ListNode* next = NULL;
